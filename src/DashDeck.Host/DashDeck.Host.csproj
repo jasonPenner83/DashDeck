@@ -33,7 +33,7 @@
   <ItemGroup>
     <!-- MVVM in the shell only (ADR-0011). This must never reach DashDeck.Abstractions,
          which ADR-0002 keeps dependency-free because it is shared across load contexts. -->
-    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.0" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
     <PackageReference Include="LibVLCSharp.WPF" Version="3.10.1" />
     <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4191.47" />
     <PackageReference Include="VideoLAN.LibVLC.Windows" Version="3.0.23.1" />
